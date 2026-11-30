@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Guhan Purushothaman's MuJoCo manipulation benchmark, robot dataset release audit, and system identification with physical ALOHA arm data.">
+  <title>Robotics systems & evaluation · Guhan Purushothaman</title>
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/style.css">
+  <script type="module" src="./assets/site.js"></script>
+</head>
+<body data-page="home" data-base="./">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="identity" href="./"><span class="brand" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Guhan Purushothaman</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="projects-link" href="./#projects">Projects</a>
+        <a class="git-link" href="https://github.com/guhanp09/robotics-systems-lab">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell">
+    <section class="home-hero">
+      <div class="hero-text">
+        <p class="tagline">Mechanical engineering · applied mathematics</p>
+        <h1>Robotics systems<br> &amp; evaluation</h1>
+        <p class="deck">MuJoCo manipulation benchmarks, release checks for robot datasets, and joint-response models tested on physical arm logs.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="https://github.com/guhanp09/robotics-systems-lab">Browse source <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="dark stage">
+        <div class="stage-header"><span class="stage-title"><i class="indicator"></i>Dual-arm tabletop benchmark</span><span class="stage-meta">MuJoCo replay</span></div>
+        <canvas id="hero-motion" class="plot motion" role="img" aria-label="Top-down view of two articulated planar arms pushing disks toward target rings.">Dual arms push a disk each toward a tabletop target.</canvas>
+        <div class="stage-footer"><span class="stage-meta" id="hero-sample">Nominal mount geometry</span><a href="benchmark/">Open replay <span aria-hidden="true">→</span></a></div>
+      </div>
+    </section>
+    <div class="metrics" aria-label="Results at a glance">
+      <div class="metric"><strong id="rollout-count">—</strong><span>Seeded MuJoCo rollouts</span></div>
+      <div class="metric"><strong id="hardware-frames">—</strong><span>Physical ALOHA frames</span></div>
+      <div class="metric"><strong id="held-out-rmse">—</strong><span>Held-out joint RMSE</span></div>
+    </div>
+    <section id="projects" class="projects">
+      <div class="section-head"><h2>Projects</h2></div>
+      <div class="projects-grid">
+        <a class="project-card" href="benchmark/">
+          <canvas id="motion-thumb" class="thumb" aria-hidden="true"></canvas>
+          <div class="card-body"><h3>Manipulation Bench</h3><p>Compare learned IK checkpoints and an analytic baseline on matched scenes and seeds.</p><span class="text-link">Replay trials <span aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="project-card" href="data-release/">
+          <div class="thumb copy" aria-hidden="true"><span>Parquet</span>→<span>SI schema</span>→<span>Audit</span></div>
+          <div class="card-body"><h3>Robot Dataset Release</h3><p>Inspect frame and unit conversions and inject faults into a snapshot audit.</p><span class="text-link">Try the audit <span aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="project-card" href="system-id/">
+          <canvas id="response-thumb" class="thumb" aria-hidden="true"></canvas>
+          <div class="card-body"><h3>Arm System Identification</h3><p>Compare commanded, measured, and modeled joint motion on held-out ALOHA recordings.</p><span class="text-link">Inspect fit <span aria-hidden="true">→</span></span></div>
+        </a>
+      </div>
+    </section>
+    <div id="page-error" class="error-state" role="alert" hidden></div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner"><span>Guhan Purushothaman · IIT Madras · Mechanical Engineering</span><a href="https://github.com/guhanp09/robotics-systems-lab">Source on GitHub <span aria-hidden="true">↗</span></a></div>
+  </footer>
+</body>
+</html>

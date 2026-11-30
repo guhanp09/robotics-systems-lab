@@ -1,0 +1,20 @@
+{
+  "nominal": {
+    "max_frame_error_m": 0.0,
+    "mjcf_sha256": "cfe4111a7b60aa0208aad835f0b3d77e110f320daa42c5fdd4d3cb0f715e5473",
+    "positions_compared": 36,
+    "urdf_sha256": "f68bfa33a33eab6ab83e88392f84e53ad6a2c2ab31cae150eaf8f292f2fb630a"
+  },
+  "shift": {
+    "max_frame_error_m": 0.0,
+    "mjcf_sha256": "79cbf0a461f63ce2006f35127cb84ad3ce04921316ea0dc76d75200e30c82152",
+    "positions_compared": 36,
+    "urdf_sha256": "f68bfa33a33eab6ab83e88392f84e53ad6a2c2ab31cae150eaf8f292f2fb630a"
+  },
+  "wide": {
+    "max_frame_error_m": 0.0,
+    "mjcf_sha256": "d6e730d3c703cad1722b3baa24296b47d11db8c77f476c4787d8559b8f1f4481",
+    "positions_compared": 36,
+    "urdf_sha256": "40cb4037757c99598e499bb3bdc6f41087dc75ada8542f787f35d790fd081efc"
+  }
+}

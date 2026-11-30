@@ -1,0 +1,3979 @@
+{
+  "base_y_m": -0.09,
+  "checkpoint_sha256": "1d0ae876c9d0247122c66857b647892ca19801fe5275459784df0768d4c6146e",
+  "control_dt": 0.02,
+  "duration": 4.0,
+  "episodes": {
+    "nominal/analytic": [
+      {
+        "clearance_mm": 233.17,
+        "contact_ticks": [
+          9,
+          8
+        ],
+        "error_mm": [
+          10.37,
+          7.85
+        ],
+        "goals": [
+          [
+            -0.13525,
+            0.23498
+          ],
+          [
+            0.12155,
+            0.23003
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 110,
+        "starts": [
+          [
+            -0.12381,
+            0.09332
+          ],
+          [
+            0.14053,
+            0.09306
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 251.45,
+        "contact_ticks": [
+          6,
+          9
+        ],
+        "error_mm": [
+          8.58,
+          8.16
+        ],
+        "goals": [
+          [
+            -0.13223,
+            0.20535
+          ],
+          [
+            0.14825,
+            0.24127
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 111,
+        "starts": [
+          [
+            -0.144,
+            0.0844
+          ],
+          [
+            0.13516,
+            0.09711
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 245.07,
+        "contact_ticks": [
+          9,
+          10
+        ],
+        "error_mm": [
+          3.76,
+          19.23
+        ],
+        "goals": [
+          [
+            -0.16359,
+            0.23335
+          ],
+          [
+            0.15716,
+            0.20552
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 112,
+        "starts": [
+          [
+            -0.14497,
+            0.10195
+          ],
+          [
+            0.14277,
+            0.08045
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 240.54,
+        "contact_ticks": [
+          8,
+          7
+        ],
+        "error_mm": [
+          15.88,
+          3.94
+        ],
+        "goals": [
+          [
+            -0.14795,
+            0.22889
+          ],
+          [
+            0.12562,
+            0.21848
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 113,
+        "starts": [
+          [
+            -0.14616,
+            0.08392
+          ],
+          [
+            0.12576,
+            0.09587
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 189.97,
+        "contact_ticks": [
+          6,
+          6
+        ],
+        "error_mm": [
+          11.54,
+          12.55
+        ],
+        "goals": [
+          [
+            -0.12431,
+            0.21912
+          ],
+          [
+            0.1304,
+            0.23017
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 114,
+        "starts": [
+          [
+            -0.12907,
+            0.0837
+          ],
+          [
+            0.13327,
+            0.09831
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 224.44,
+        "contact_ticks": [
+          10,
+          8
+        ],
+        "error_mm": [
+          26.75,
+          14.08
+        ],
+        "goals": [
+          [
+            -0.15171,
+            0.21688
+          ],
+          [
+            0.14168,
+            0.23041
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 115,
+        "starts": [
+          [
+            -0.12974,
+            0.0957
+          ],
+          [
+            0.13615,
+            0.10135
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 230.93,
+        "contact_ticks": [
+          7,
+          8
+        ],
+        "error_mm": [
+          10.42,
+          7.33
+        ],
+        "goals": [
+          [
+            -0.14318,
+            0.23695
+          ],
+          [
+            0.13809,
+            0.23749
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 116,
+        "starts": [
+          [
+            -0.14352,
+            0.1028
+          ],
+          [
+            0.14689,
+            0.10472
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 231.18,
+        "contact_ticks": [
+          7,
+          9
+        ],
+        "error_mm": [
+          6.0,
+          14.47
+        ],
+        "goals": [
+          [
+            -0.12466,
+            0.21027
+          ],
+          [
+            0.14641,
+            0.21794
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 117,
+        "starts": [
+          [
+            -0.12525,
+            0.0841
+          ],
+          [
+            0.13771,
+            0.08937
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 223.17,
+        "contact_ticks": [
+          6,
+          9
+        ],
+        "error_mm": [
+          6.2,
+          18.35
+        ],
+        "goals": [
+          [
+            -0.12247,
+            0.22337
+          ],
+          [
+            0.13681,
+            0.22866
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 118,
+        "starts": [
+          [
+            -0.1238,
+            0.10438
+          ],
+          [
+            0.12922,
+            0.0856
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 215.03,
+        "contact_ticks": [
+          7,
+          7
+        ],
+        "error_mm": [
+          17.91,
+          6.74
+        ],
+        "goals": [
+          [
+            -0.11185,
+            0.21768
+          ],
+          [
+            0.14608,
+            0.20218
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 119,
+        "starts": [
+          [
+            -0.12314,
+            0.09903
+          ],
+          [
+            0.14329,
+            0.08373
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 211.63,
+        "contact_ticks": [
+          7,
+          7
+        ],
+        "error_mm": [
+          11.71,
+          7.31
+        ],
+        "goals": [
+          [
+            -0.12238,
+            0.21467
+          ],
+          [
+            0.13043,
+            0.22508
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 120,
+        "starts": [
+          [
+            -0.1258,
+            0.08148
+          ],
+          [
+            0.12853,
+            0.097
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 208.28,
+        "contact_ticks": [
+          7,
+          6
+        ],
+        "error_mm": [
+          10.65,
+          9.87
+        ],
+        "goals": [
+          [
+            -0.12743,
+            0.22716
+          ],
+          [
+            0.14099,
+            0.22354
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 121,
+        "starts": [
+          [
+            -0.13155,
+            0.08775
+          ],
+          [
+            0.14343,
+            0.0951
+          ]
+        ],
+        "success": true
+      }
+    ],
+    "nominal/clone-full": [
+      {
+        "clearance_mm": 228.89,
+        "contact_ticks": [
+          9,
+          7
+        ],
+        "error_mm": [
+          11.08,
+          5.04
+        ],
+        "goals": [
+          [
+            -0.13525,
+            0.23498
+          ],
+          [
+            0.12155,
+            0.23003
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 110,
+        "starts": [
+          [
+            -0.12381,
+            0.09332
+          ],
+          [
+            0.14053,
+            0.09306
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 225.35,
+        "contact_ticks": [
+          7,
+          10
+        ],
+        "error_mm": [
+          18.06,
+          18.08
+        ],
+        "goals": [
+          [
+            -0.13223,
+            0.20535
+          ],
+          [
+            0.14825,
+            0.24127
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 111,
+        "starts": [
+          [
+            -0.144,
+            0.0844
+          ],
+          [
+            0.13516,
+            0.09711
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 243.7,
+        "contact_ticks": [
+          9,
+          9
+        ],
+        "error_mm": [
+          6.99,
+          9.1
+        ],
+        "goals": [
+          [
+            -0.16359,
+            0.23335
+          ],
+          [
+            0.15716,
+            0.20552
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 112,
+        "starts": [
+          [
+            -0.14497,
+            0.10195
+          ],
+          [
+            0.14277,
+            0.08045
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 211.74,
+        "contact_ticks": [
+          9,
+          8
+        ],
+        "error_mm": [
+          24.39,
+          6.0
+        ],
+        "goals": [
+          [
+            -0.14795,
+            0.22889
+          ],
+          [
+            0.12562,
+            0.21848
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 113,
+        "starts": [
+          [
+            -0.14616,
+            0.08392
+          ],
+          [
+            0.12576,
+            0.09587
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 183.29,
+        "contact_ticks": [
+          8,
+          9
+        ],
+        "error_mm": [
+          11.39,
+          19.61
+        ],
+        "goals": [
+          [
+            -0.12431,
+            0.21912
+          ],
+          [
+            0.1304,
+            0.23017
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 114,
+        "starts": [
+          [
+            -0.12907,
+            0.0837
+          ],
+          [
+            0.13327,
+            0.09831
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 223.63,
+        "contact_ticks": [
+          10,
+          10
+        ],
+        "error_mm": [
+          25.07,
+          13.84
+        ],
+        "goals": [
+          [
+            -0.15171,
+            0.21688
+          ],
+          [
+            0.14168,
+            0.23041
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 115,
+        "starts": [
+          [
+            -0.12974,
+            0.0957
+          ],
+          [
+            0.13615,
+            0.10135
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 215.15,
+        "contact_ticks": [
+          10,
+          8
+        ],
+        "error_mm": [
+          11.19,
+          9.07
+        ],
+        "goals": [
+          [
+            -0.14318,
+            0.23695
+          ],
+          [
+            0.13809,
+            0.23749
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 116,
+        "starts": [
+          [
+            -0.14352,
+            0.1028
+          ],
+          [
+            0.14689,
+            0.10472
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 230.01,
+        "contact_ticks": [
+          8,
+          9
+        ],
+        "error_mm": [
+          12.35,
+          19.81
+        ],
+        "goals": [
+          [
+            -0.12466,
+            0.21027
+          ],
+          [
+            0.14641,
+            0.21794
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 117,
+        "starts": [
+          [
+            -0.12525,
+            0.0841
+          ],
+          [
+            0.13771,
+            0.08937
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 214.82,
+        "contact_ticks": [
+          7,
+          10
+        ],
+        "error_mm": [
+          12.54,
+          16.7
+        ],
+        "goals": [
+          [
+            -0.12247,
+            0.22337
+          ],
+          [
+            0.13681,
+            0.22866
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 118,
+        "starts": [
+          [
+            -0.1238,
+            0.10438
+          ],
+          [
+            0.12922,
+            0.0856
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 200.18,
+        "contact_ticks": [
+          9,
+          8
+        ],
+        "error_mm": [
+          14.77,
+          16.64
+        ],
+        "goals": [
+          [
+            -0.11185,
+            0.21768
+          ],
+          [
+            0.14608,
+            0.20218
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 119,
+        "starts": [
+          [
+            -0.12314,
+            0.09903
+          ],
+          [
+            0.14329,
+            0.08373
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 199.44,
+        "contact_ticks": [
+          9,
+          10
+        ],
+        "error_mm": [
+          26.87,
+          11.75
+        ],
+        "goals": [
+          [
+            -0.12238,
+            0.21467
+          ],
+          [
+            0.13043,
+            0.22508
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 120,
+        "starts": [
+          [
+            -0.1258,
+            0.08148
+          ],
+          [
+            0.12853,
+            0.097
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 201.44,
+        "contact_ticks": [
+          9,
+          8
+        ],
+        "error_mm": [
+          11.83,
+          8.35
+        ],
+        "goals": [
+          [
+            -0.12743,
+            0.22716
+          ],
+          [
+            0.14099,
+            0.22354
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 121,
+        "starts": [
+          [
+            -0.13155,
+            0.08775
+          ],
+          [
+            0.14343,
+            0.0951
+          ]
+        ],
+        "success": true
+      }
+    ],
+    "nominal/clone-small": [
+      {
+        "clearance_mm": 177.14,
+        "contact_ticks": [
+          22,
+          13
+        ],
+        "error_mm": [
+          26.47,
+          4.75
+        ],
+        "goals": [
+          [
+            -0.13525,
+            0.23498
+          ],
+          [
+            0.12155,
+            0.23003
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 110,
+        "starts": [
+          [
+            -0.12381,
+            0.09332
+          ],
+          [
+            0.14053,
+            0.09306
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 202.33,
+        "contact_ticks": [
+          14,
+          24
+        ],
+        "error_mm": [
+          5.75,
+          17.67
+        ],
+        "goals": [
+          [
+            -0.13223,
+            0.20535
+          ],
+          [
+            0.14825,
+            0.24127
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 111,
+        "starts": [
+          [
+            -0.144,
+            0.0844
+          ],
+          [
+            0.13516,
+            0.09711
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 206.56,
+        "contact_ticks": [
+          27,
+          28
+        ],
+        "error_mm": [
+          8.94,
+          22.36
+        ],
+        "goals": [
+          [
+            -0.16359,
+            0.23335
+          ],
+          [
+            0.15716,
+            0.20552
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 112,
+        "starts": [
+          [
+            -0.14497,
+            0.10195
+          ],
+          [
+            0.14277,
+            0.08045
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 207.97,
+        "contact_ticks": [
+          26,
+          11
+        ],
+        "error_mm": [
+          26.32,
+          4.43
+        ],
+        "goals": [
+          [
+            -0.14795,
+            0.22889
+          ],
+          [
+            0.12562,
+            0.21848
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 113,
+        "starts": [
+          [
+            -0.14616,
+            0.08392
+          ],
+          [
+            0.12576,
+            0.09587
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 160.44,
+        "contact_ticks": [
+          15,
+          16
+        ],
+        "error_mm": [
+          33.95,
+          31.59
+        ],
+        "goals": [
+          [
+            -0.12431,
+            0.21912
+          ],
+          [
+            0.1304,
+            0.23017
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 114,
+        "starts": [
+          [
+            -0.12907,
+            0.0837
+          ],
+          [
+            0.13327,
+            0.09831
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 221.86,
+        "contact_ticks": [
+          25,
+          19
+        ],
+        "error_mm": [
+          23.28,
+          5.45
+        ],
+        "goals": [
+          [
+            -0.15171,
+            0.21688
+          ],
+          [
+            0.14168,
+            0.23041
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 115,
+        "starts": [
+          [
+            -0.12974,
+            0.0957
+          ],
+          [
+            0.13615,
+            0.10135
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 205.83,
+        "contact_ticks": [
+          18,
+          17
+        ],
+        "error_mm": [
+          29.18,
+          31.82
+        ],
+        "goals": [
+          [
+            -0.14318,
+            0.23695
+          ],
+          [
+            0.13809,
+            0.23749
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 116,
+        "starts": [
+          [
+            -0.14352,
+            0.1028
+          ],
+          [
+            0.14689,
+            0.10472
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 193.66,
+        "contact_ticks": [
+          11,
+          24
+        ],
+        "error_mm": [
+          10.9,
+          28.0
+        ],
+        "goals": [
+          [
+            -0.12466,
+            0.21027
+          ],
+          [
+            0.14641,
+            0.21794
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 117,
+        "starts": [
+          [
+            -0.12525,
+            0.0841
+          ],
+          [
+            0.13771,
+            0.08937
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 192.13,
+        "contact_ticks": [
+          10,
+          21
+        ],
+        "error_mm": [
+          9.14,
+          10.95
+        ],
+        "goals": [
+          [
+            -0.12247,
+            0.22337
+          ],
+          [
+            0.13681,
+            0.22866
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 118,
+        "starts": [
+          [
+            -0.1238,
+            0.10438
+          ],
+          [
+            0.12922,
+            0.0856
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 194.24,
+        "contact_ticks": [
+          10,
+          27
+        ],
+        "error_mm": [
+          11.06,
+          10.33
+        ],
+        "goals": [
+          [
+            -0.11185,
+            0.21768
+          ],
+          [
+            0.14608,
+            0.20218
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 119,
+        "starts": [
+          [
+            -0.12314,
+            0.09903
+          ],
+          [
+            0.14329,
+            0.08373
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 158.07,
+        "contact_ticks": [
+          13,
+          16
+        ],
+        "error_mm": [
+          11.0,
+          30.89
+        ],
+        "goals": [
+          [
+            -0.12238,
+            0.21467
+          ],
+          [
+            0.13043,
+            0.22508
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 120,
+        "starts": [
+          [
+            -0.1258,
+            0.08148
+          ],
+          [
+            0.12853,
+            0.097
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 173.43,
+        "contact_ticks": [
+          15,
+          18
+        ],
+        "error_mm": [
+          33.85,
+          28.28
+        ],
+        "goals": [
+          [
+            -0.12743,
+            0.22716
+          ],
+          [
+            0.14099,
+            0.22354
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 121,
+        "starts": [
+          [
+            -0.13155,
+            0.08775
+          ],
+          [
+            0.14343,
+            0.0951
+          ]
+        ],
+        "success": false
+      }
+    ],
+    "shift/analytic": [
+      {
+        "clearance_mm": 215.14,
+        "contact_ticks": [
+          10,
+          11
+        ],
+        "error_mm": [
+          17.35,
+          25.94
+        ],
+        "goals": [
+          [
+            -0.13525,
+            0.23498
+          ],
+          [
+            0.12155,
+            0.23003
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 110,
+        "starts": [
+          [
+            -0.12381,
+            0.09332
+          ],
+          [
+            0.14053,
+            0.09306
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 217.04,
+        "contact_ticks": [
+          8,
+          11
+        ],
+        "error_mm": [
+          5.63,
+          7.22
+        ],
+        "goals": [
+          [
+            -0.13223,
+            0.20535
+          ],
+          [
+            0.14825,
+            0.24127
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 111,
+        "starts": [
+          [
+            -0.144,
+            0.0844
+          ],
+          [
+            0.13516,
+            0.09711
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 245.07,
+        "contact_ticks": [
+          9,
+          9
+        ],
+        "error_mm": [
+          17.48,
+          27.48
+        ],
+        "goals": [
+          [
+            -0.16359,
+            0.23335
+          ],
+          [
+            0.15716,
+            0.20552
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 112,
+        "starts": [
+          [
+            -0.14497,
+            0.10195
+          ],
+          [
+            0.14277,
+            0.08045
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 231.29,
+        "contact_ticks": [
+          10,
+          8
+        ],
+        "error_mm": [
+          4.85,
+          6.23
+        ],
+        "goals": [
+          [
+            -0.14795,
+            0.22889
+          ],
+          [
+            0.12562,
+            0.21848
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 113,
+        "starts": [
+          [
+            -0.14616,
+            0.08392
+          ],
+          [
+            0.12576,
+            0.09587
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 217.42,
+        "contact_ticks": [
+          9,
+          9
+        ],
+        "error_mm": [
+          7.5,
+          1.51
+        ],
+        "goals": [
+          [
+            -0.12431,
+            0.21912
+          ],
+          [
+            0.1304,
+            0.23017
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 114,
+        "starts": [
+          [
+            -0.12907,
+            0.0837
+          ],
+          [
+            0.13327,
+            0.09831
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 224.44,
+        "contact_ticks": [
+          10,
+          9
+        ],
+        "error_mm": [
+          6.33,
+          6.68
+        ],
+        "goals": [
+          [
+            -0.15171,
+            0.21688
+          ],
+          [
+            0.14168,
+            0.23041
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 115,
+        "starts": [
+          [
+            -0.12974,
+            0.0957
+          ],
+          [
+            0.13615,
+            0.10135
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 245.36,
+        "contact_ticks": [
+          9,
+          10
+        ],
+        "error_mm": [
+          6.62,
+          7.57
+        ],
+        "goals": [
+          [
+            -0.14318,
+            0.23695
+          ],
+          [
+            0.13809,
+            0.23749
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 116,
+        "starts": [
+          [
+            -0.14352,
+            0.1028
+          ],
+          [
+            0.14689,
+            0.10472
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 203.61,
+        "contact_ticks": [
+          9,
+          9
+        ],
+        "error_mm": [
+          1.9,
+          26.55
+        ],
+        "goals": [
+          [
+            -0.12466,
+            0.21027
+          ],
+          [
+            0.14641,
+            0.21794
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 117,
+        "starts": [
+          [
+            -0.12525,
+            0.0841
+          ],
+          [
+            0.13771,
+            0.08937
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 197.59,
+        "contact_ticks": [
+          8,
+          10
+        ],
+        "error_mm": [
+          8.58,
+          13.33
+        ],
+        "goals": [
+          [
+            -0.12247,
+            0.22337
+          ],
+          [
+            0.13681,
+            0.22866
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 118,
+        "starts": [
+          [
+            -0.1238,
+            0.10438
+          ],
+          [
+            0.12922,
+            0.0856
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 208.16,
+        "contact_ticks": [
+          9,
+          8
+        ],
+        "error_mm": [
+          1.22,
+          6.49
+        ],
+        "goals": [
+          [
+            -0.11185,
+            0.21768
+          ],
+          [
+            0.14608,
+            0.20218
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 119,
+        "starts": [
+          [
+            -0.12314,
+            0.09903
+          ],
+          [
+            0.14329,
+            0.08373
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 211.07,
+        "contact_ticks": [
+          10,
+          9
+        ],
+        "error_mm": [
+          7.5,
+          4.21
+        ],
+        "goals": [
+          [
+            -0.12238,
+            0.21467
+          ],
+          [
+            0.13043,
+            0.22508
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 120,
+        "starts": [
+          [
+            -0.1258,
+            0.08148
+          ],
+          [
+            0.12853,
+            0.097
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 234.88,
+        "contact_ticks": [
+          10,
+          9
+        ],
+        "error_mm": [
+          2.23,
+          3.82
+        ],
+        "goals": [
+          [
+            -0.12743,
+            0.22716
+          ],
+          [
+            0.14099,
+            0.22354
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 121,
+        "starts": [
+          [
+            -0.13155,
+            0.08775
+          ],
+          [
+            0.14343,
+            0.0951
+          ]
+        ],
+        "success": true
+      }
+    ],
+    "shift/clone-full": [
+      {
+        "clearance_mm": 204.37,
+        "contact_ticks": [
+          13,
+          12
+        ],
+        "error_mm": [
+          5.18,
+          28.92
+        ],
+        "goals": [
+          [
+            -0.13525,
+            0.23498
+          ],
+          [
+            0.12155,
+            0.23003
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 110,
+        "starts": [
+          [
+            -0.12381,
+            0.09332
+          ],
+          [
+            0.14053,
+            0.09306
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 231.06,
+        "contact_ticks": [
+          9,
+          11
+        ],
+        "error_mm": [
+          7.61,
+          7.52
+        ],
+        "goals": [
+          [
+            -0.13223,
+            0.20535
+          ],
+          [
+            0.14825,
+            0.24127
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 111,
+        "starts": [
+          [
+            -0.144,
+            0.0844
+          ],
+          [
+            0.13516,
+            0.09711
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 214.69,
+        "contact_ticks": [
+          9,
+          9
+        ],
+        "error_mm": [
+          19.92,
+          38.87
+        ],
+        "goals": [
+          [
+            -0.16359,
+            0.23335
+          ],
+          [
+            0.15716,
+            0.20552
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 112,
+        "starts": [
+          [
+            -0.14497,
+            0.10195
+          ],
+          [
+            0.14277,
+            0.08045
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 216.75,
+        "contact_ticks": [
+          11,
+          10
+        ],
+        "error_mm": [
+          7.11,
+          4.26
+        ],
+        "goals": [
+          [
+            -0.14795,
+            0.22889
+          ],
+          [
+            0.12562,
+            0.21848
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 113,
+        "starts": [
+          [
+            -0.14616,
+            0.08392
+          ],
+          [
+            0.12576,
+            0.09587
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 215.36,
+        "contact_ticks": [
+          10,
+          11
+        ],
+        "error_mm": [
+          0.88,
+          4.02
+        ],
+        "goals": [
+          [
+            -0.12431,
+            0.21912
+          ],
+          [
+            0.1304,
+            0.23017
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 114,
+        "starts": [
+          [
+            -0.12907,
+            0.0837
+          ],
+          [
+            0.13327,
+            0.09831
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 220.81,
+        "contact_ticks": [
+          9,
+          10
+        ],
+        "error_mm": [
+          15.32,
+          2.03
+        ],
+        "goals": [
+          [
+            -0.15171,
+            0.21688
+          ],
+          [
+            0.14168,
+            0.23041
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 115,
+        "starts": [
+          [
+            -0.12974,
+            0.0957
+          ],
+          [
+            0.13615,
+            0.10135
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 234.07,
+        "contact_ticks": [
+          15,
+          9
+        ],
+        "error_mm": [
+          8.94,
+          7.05
+        ],
+        "goals": [
+          [
+            -0.14318,
+            0.23695
+          ],
+          [
+            0.13809,
+            0.23749
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 116,
+        "starts": [
+          [
+            -0.14352,
+            0.1028
+          ],
+          [
+            0.14689,
+            0.10472
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 199.26,
+        "contact_ticks": [
+          10,
+          10
+        ],
+        "error_mm": [
+          8.45,
+          15.4
+        ],
+        "goals": [
+          [
+            -0.12466,
+            0.21027
+          ],
+          [
+            0.14641,
+            0.21794
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 117,
+        "starts": [
+          [
+            -0.12525,
+            0.0841
+          ],
+          [
+            0.13771,
+            0.08937
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 200.73,
+        "contact_ticks": [
+          10,
+          11
+        ],
+        "error_mm": [
+          5.31,
+          6.93
+        ],
+        "goals": [
+          [
+            -0.12247,
+            0.22337
+          ],
+          [
+            0.13681,
+            0.22866
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 118,
+        "starts": [
+          [
+            -0.1238,
+            0.10438
+          ],
+          [
+            0.12922,
+            0.0856
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 215.25,
+        "contact_ticks": [
+          9,
+          9
+        ],
+        "error_mm": [
+          7.14,
+          10.93
+        ],
+        "goals": [
+          [
+            -0.11185,
+            0.21768
+          ],
+          [
+            0.14608,
+            0.20218
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 119,
+        "starts": [
+          [
+            -0.12314,
+            0.09903
+          ],
+          [
+            0.14329,
+            0.08373
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 208.52,
+        "contact_ticks": [
+          11,
+          11
+        ],
+        "error_mm": [
+          6.45,
+          4.43
+        ],
+        "goals": [
+          [
+            -0.12238,
+            0.21467
+          ],
+          [
+            0.13043,
+            0.22508
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 120,
+        "starts": [
+          [
+            -0.1258,
+            0.08148
+          ],
+          [
+            0.12853,
+            0.097
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 221.41,
+        "contact_ticks": [
+          10,
+          9
+        ],
+        "error_mm": [
+          5.45,
+          6.68
+        ],
+        "goals": [
+          [
+            -0.12743,
+            0.22716
+          ],
+          [
+            0.14099,
+            0.22354
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 121,
+        "starts": [
+          [
+            -0.13155,
+            0.08775
+          ],
+          [
+            0.14343,
+            0.0951
+          ]
+        ],
+        "success": true
+      }
+    ],
+    "shift/clone-small": [
+      {
+        "clearance_mm": 214.27,
+        "contact_ticks": [
+          21,
+          28
+        ],
+        "error_mm": [
+          3.59,
+          27.87
+        ],
+        "goals": [
+          [
+            -0.13525,
+            0.23498
+          ],
+          [
+            0.12155,
+            0.23003
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 110,
+        "starts": [
+          [
+            -0.12381,
+            0.09332
+          ],
+          [
+            0.14053,
+            0.09306
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 241.37,
+        "contact_ticks": [
+          28,
+          26
+        ],
+        "error_mm": [
+          10.88,
+          3.85
+        ],
+        "goals": [
+          [
+            -0.13223,
+            0.20535
+          ],
+          [
+            0.14825,
+            0.24127
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 111,
+        "starts": [
+          [
+            -0.144,
+            0.0844
+          ],
+          [
+            0.13516,
+            0.09711
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 248.95,
+        "contact_ticks": [
+          31,
+          31
+        ],
+        "error_mm": [
+          4.34,
+          11.34
+        ],
+        "goals": [
+          [
+            -0.16359,
+            0.23335
+          ],
+          [
+            0.15716,
+            0.20552
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 112,
+        "starts": [
+          [
+            -0.14497,
+            0.10195
+          ],
+          [
+            0.14277,
+            0.08045
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 231.98,
+        "contact_ticks": [
+          32,
+          29
+        ],
+        "error_mm": [
+          23.22,
+          12.6
+        ],
+        "goals": [
+          [
+            -0.14795,
+            0.22889
+          ],
+          [
+            0.12562,
+            0.21848
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 113,
+        "starts": [
+          [
+            -0.14616,
+            0.08392
+          ],
+          [
+            0.12576,
+            0.09587
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 210.12,
+        "contact_ticks": [
+          21,
+          24
+        ],
+        "error_mm": [
+          18.5,
+          8.02
+        ],
+        "goals": [
+          [
+            -0.12431,
+            0.21912
+          ],
+          [
+            0.1304,
+            0.23017
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 114,
+        "starts": [
+          [
+            -0.12907,
+            0.0837
+          ],
+          [
+            0.13327,
+            0.09831
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 230.14,
+        "contact_ticks": [
+          21,
+          26
+        ],
+        "error_mm": [
+          6.98,
+          1.21
+        ],
+        "goals": [
+          [
+            -0.15171,
+            0.21688
+          ],
+          [
+            0.14168,
+            0.23041
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 115,
+        "starts": [
+          [
+            -0.12974,
+            0.0957
+          ],
+          [
+            0.13615,
+            0.10135
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 223.3,
+        "contact_ticks": [
+          26,
+          29
+        ],
+        "error_mm": [
+          18.88,
+          22.29
+        ],
+        "goals": [
+          [
+            -0.14318,
+            0.23695
+          ],
+          [
+            0.13809,
+            0.23749
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 116,
+        "starts": [
+          [
+            -0.14352,
+            0.1028
+          ],
+          [
+            0.14689,
+            0.10472
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 223.24,
+        "contact_ticks": [
+          22,
+          29
+        ],
+        "error_mm": [
+          8.81,
+          2.97
+        ],
+        "goals": [
+          [
+            -0.12466,
+            0.21027
+          ],
+          [
+            0.14641,
+            0.21794
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 117,
+        "starts": [
+          [
+            -0.12525,
+            0.0841
+          ],
+          [
+            0.13771,
+            0.08937
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 210.95,
+        "contact_ticks": [
+          22,
+          26
+        ],
+        "error_mm": [
+          3.91,
+          2.32
+        ],
+        "goals": [
+          [
+            -0.12247,
+            0.22337
+          ],
+          [
+            0.13681,
+            0.22866
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 118,
+        "starts": [
+          [
+            -0.1238,
+            0.10438
+          ],
+          [
+            0.12922,
+            0.0856
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 225.44,
+        "contact_ticks": [
+          23,
+          31
+        ],
+        "error_mm": [
+          15.06,
+          8.99
+        ],
+        "goals": [
+          [
+            -0.11185,
+            0.21768
+          ],
+          [
+            0.14608,
+            0.20218
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 119,
+        "starts": [
+          [
+            -0.12314,
+            0.09903
+          ],
+          [
+            0.14329,
+            0.08373
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 214.32,
+        "contact_ticks": [
+          22,
+          23
+        ],
+        "error_mm": [
+          6.54,
+          13.26
+        ],
+        "goals": [
+          [
+            -0.12238,
+            0.21467
+          ],
+          [
+            0.13043,
+            0.22508
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 120,
+        "starts": [
+          [
+            -0.1258,
+            0.08148
+          ],
+          [
+            0.12853,
+            0.097
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 225.85,
+        "contact_ticks": [
+          23,
+          29
+        ],
+        "error_mm": [
+          8.64,
+          10.32
+        ],
+        "goals": [
+          [
+            -0.12743,
+            0.22716
+          ],
+          [
+            0.14099,
+            0.22354
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 121,
+        "starts": [
+          [
+            -0.13155,
+            0.08775
+          ],
+          [
+            0.14343,
+            0.0951
+          ]
+        ],
+        "success": true
+      }
+    ],
+    "wide/analytic": [
+      {
+        "clearance_mm": 233.94,
+        "contact_ticks": [
+          13,
+          8
+        ],
+        "error_mm": [
+          10.48,
+          8.93
+        ],
+        "goals": [
+          [
+            -0.13525,
+            0.23498
+          ],
+          [
+            0.12155,
+            0.23003
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 110,
+        "starts": [
+          [
+            -0.12381,
+            0.09332
+          ],
+          [
+            0.14053,
+            0.09306
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 251.45,
+        "contact_ticks": [
+          9,
+          13
+        ],
+        "error_mm": [
+          5.62,
+          7.69
+        ],
+        "goals": [
+          [
+            -0.13223,
+            0.20535
+          ],
+          [
+            0.14825,
+            0.24127
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 111,
+        "starts": [
+          [
+            -0.144,
+            0.0844
+          ],
+          [
+            0.13516,
+            0.09711
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 245.07,
+        "contact_ticks": [
+          11,
+          12
+        ],
+        "error_mm": [
+          16.63,
+          18.99
+        ],
+        "goals": [
+          [
+            -0.16359,
+            0.23335
+          ],
+          [
+            0.15716,
+            0.20552
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 112,
+        "starts": [
+          [
+            -0.14497,
+            0.10195
+          ],
+          [
+            0.14277,
+            0.08045
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 240.91,
+        "contact_ticks": [
+          8,
+          7
+        ],
+        "error_mm": [
+          12.11,
+          9.87
+        ],
+        "goals": [
+          [
+            -0.14795,
+            0.22889
+          ],
+          [
+            0.12562,
+            0.21848
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 113,
+        "starts": [
+          [
+            -0.14616,
+            0.08392
+          ],
+          [
+            0.12576,
+            0.09587
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 182.15,
+        "contact_ticks": [
+          8,
+          7
+        ],
+        "error_mm": [
+          6.27,
+          11.74
+        ],
+        "goals": [
+          [
+            -0.12431,
+            0.21912
+          ],
+          [
+            0.1304,
+            0.23017
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 114,
+        "starts": [
+          [
+            -0.12907,
+            0.0837
+          ],
+          [
+            0.13327,
+            0.09831
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 224.44,
+        "contact_ticks": [
+          12,
+          9
+        ],
+        "error_mm": [
+          20.5,
+          6.77
+        ],
+        "goals": [
+          [
+            -0.15171,
+            0.21688
+          ],
+          [
+            0.14168,
+            0.23041
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 115,
+        "starts": [
+          [
+            -0.12974,
+            0.0957
+          ],
+          [
+            0.13615,
+            0.10135
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 225.66,
+        "contact_ticks": [
+          8,
+          8
+        ],
+        "error_mm": [
+          4.58,
+          4.21
+        ],
+        "goals": [
+          [
+            -0.14318,
+            0.23695
+          ],
+          [
+            0.13809,
+            0.23749
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 116,
+        "starts": [
+          [
+            -0.14352,
+            0.1028
+          ],
+          [
+            0.14689,
+            0.10472
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 231.18,
+        "contact_ticks": [
+          7,
+          12
+        ],
+        "error_mm": [
+          11.34,
+          12.8
+        ],
+        "goals": [
+          [
+            -0.12466,
+            0.21027
+          ],
+          [
+            0.14641,
+            0.21794
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 117,
+        "starts": [
+          [
+            -0.12525,
+            0.0841
+          ],
+          [
+            0.13771,
+            0.08937
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 223.17,
+        "contact_ticks": [
+          7,
+          10
+        ],
+        "error_mm": [
+          6.11,
+          10.29
+        ],
+        "goals": [
+          [
+            -0.12247,
+            0.22337
+          ],
+          [
+            0.13681,
+            0.22866
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 118,
+        "starts": [
+          [
+            -0.1238,
+            0.10438
+          ],
+          [
+            0.12922,
+            0.0856
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 208.2,
+        "contact_ticks": [
+          8,
+          7
+        ],
+        "error_mm": [
+          9.13,
+          5.4
+        ],
+        "goals": [
+          [
+            -0.11185,
+            0.21768
+          ],
+          [
+            0.14608,
+            0.20218
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 119,
+        "starts": [
+          [
+            -0.12314,
+            0.09903
+          ],
+          [
+            0.14329,
+            0.08373
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 201.4,
+        "contact_ticks": [
+          8,
+          8
+        ],
+        "error_mm": [
+          7.2,
+          3.13
+        ],
+        "goals": [
+          [
+            -0.12238,
+            0.21467
+          ],
+          [
+            0.13043,
+            0.22508
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 120,
+        "starts": [
+          [
+            -0.1258,
+            0.08148
+          ],
+          [
+            0.12853,
+            0.097
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 198.54,
+        "contact_ticks": [
+          7,
+          7
+        ],
+        "error_mm": [
+          8.78,
+          13.81
+        ],
+        "goals": [
+          [
+            -0.12743,
+            0.22716
+          ],
+          [
+            0.14099,
+            0.22354
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 121,
+        "starts": [
+          [
+            -0.13155,
+            0.08775
+          ],
+          [
+            0.14343,
+            0.0951
+          ]
+        ],
+        "success": true
+      }
+    ],
+    "wide/clone-full": [
+      {
+        "clearance_mm": 230.44,
+        "contact_ticks": [
+          15,
+          16
+        ],
+        "error_mm": [
+          23.73,
+          32.25
+        ],
+        "goals": [
+          [
+            -0.13525,
+            0.23498
+          ],
+          [
+            0.12155,
+            0.23003
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 110,
+        "starts": [
+          [
+            -0.12381,
+            0.09332
+          ],
+          [
+            0.14053,
+            0.09306
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 251.23,
+        "contact_ticks": [
+          7,
+          12
+        ],
+        "error_mm": [
+          6.26,
+          3.04
+        ],
+        "goals": [
+          [
+            -0.13223,
+            0.20535
+          ],
+          [
+            0.14825,
+            0.24127
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 111,
+        "starts": [
+          [
+            -0.144,
+            0.0844
+          ],
+          [
+            0.13516,
+            0.09711
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 245.52,
+        "contact_ticks": [
+          13,
+          12
+        ],
+        "error_mm": [
+          28.73,
+          17.21
+        ],
+        "goals": [
+          [
+            -0.16359,
+            0.23335
+          ],
+          [
+            0.15716,
+            0.20552
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 112,
+        "starts": [
+          [
+            -0.14497,
+            0.10195
+          ],
+          [
+            0.14277,
+            0.08045
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 237.55,
+        "contact_ticks": [
+          8,
+          7
+        ],
+        "error_mm": [
+          3.44,
+          4.62
+        ],
+        "goals": [
+          [
+            -0.14795,
+            0.22889
+          ],
+          [
+            0.12562,
+            0.21848
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 113,
+        "starts": [
+          [
+            -0.14616,
+            0.08392
+          ],
+          [
+            0.12576,
+            0.09587
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 178.75,
+        "contact_ticks": [
+          8,
+          7
+        ],
+        "error_mm": [
+          4.49,
+          10.93
+        ],
+        "goals": [
+          [
+            -0.12431,
+            0.21912
+          ],
+          [
+            0.1304,
+            0.23017
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 114,
+        "starts": [
+          [
+            -0.12907,
+            0.0837
+          ],
+          [
+            0.13327,
+            0.09831
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 224.63,
+        "contact_ticks": [
+          13,
+          9
+        ],
+        "error_mm": [
+          17.96,
+          2.4
+        ],
+        "goals": [
+          [
+            -0.15171,
+            0.21688
+          ],
+          [
+            0.14168,
+            0.23041
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 115,
+        "starts": [
+          [
+            -0.12974,
+            0.0957
+          ],
+          [
+            0.13615,
+            0.10135
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 215.83,
+        "contact_ticks": [
+          7,
+          8
+        ],
+        "error_mm": [
+          10.51,
+          7.32
+        ],
+        "goals": [
+          [
+            -0.14318,
+            0.23695
+          ],
+          [
+            0.13809,
+            0.23749
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 116,
+        "starts": [
+          [
+            -0.14352,
+            0.1028
+          ],
+          [
+            0.14689,
+            0.10472
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 231.49,
+        "contact_ticks": [
+          8,
+          11
+        ],
+        "error_mm": [
+          6.53,
+          23.15
+        ],
+        "goals": [
+          [
+            -0.12466,
+            0.21027
+          ],
+          [
+            0.14641,
+            0.21794
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 117,
+        "starts": [
+          [
+            -0.12525,
+            0.0841
+          ],
+          [
+            0.13771,
+            0.08937
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 223.34,
+        "contact_ticks": [
+          6,
+          10
+        ],
+        "error_mm": [
+          3.99,
+          5.0
+        ],
+        "goals": [
+          [
+            -0.12247,
+            0.22337
+          ],
+          [
+            0.13681,
+            0.22866
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 118,
+        "starts": [
+          [
+            -0.1238,
+            0.10438
+          ],
+          [
+            0.12922,
+            0.0856
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 200.9,
+        "contact_ticks": [
+          8,
+          8
+        ],
+        "error_mm": [
+          11.38,
+          1.76
+        ],
+        "goals": [
+          [
+            -0.11185,
+            0.21768
+          ],
+          [
+            0.14608,
+            0.20218
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 119,
+        "starts": [
+          [
+            -0.12314,
+            0.09903
+          ],
+          [
+            0.14329,
+            0.08373
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 203.32,
+        "contact_ticks": [
+          8,
+          7
+        ],
+        "error_mm": [
+          11.57,
+          1.73
+        ],
+        "goals": [
+          [
+            -0.12238,
+            0.21467
+          ],
+          [
+            0.13043,
+            0.22508
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 120,
+        "starts": [
+          [
+            -0.1258,
+            0.08148
+          ],
+          [
+            0.12853,
+            0.097
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 199.31,
+        "contact_ticks": [
+          9,
+          8
+        ],
+        "error_mm": [
+          7.66,
+          11.2
+        ],
+        "goals": [
+          [
+            -0.12743,
+            0.22716
+          ],
+          [
+            0.14099,
+            0.22354
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 121,
+        "starts": [
+          [
+            -0.13155,
+            0.08775
+          ],
+          [
+            0.14343,
+            0.0951
+          ]
+        ],
+        "success": true
+      }
+    ],
+    "wide/clone-small": [
+      {
+        "clearance_mm": 210.26,
+        "contact_ticks": [
+          15,
+          15
+        ],
+        "error_mm": [
+          31.03,
+          40.91
+        ],
+        "goals": [
+          [
+            -0.13525,
+            0.23498
+          ],
+          [
+            0.12155,
+            0.23003
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 110,
+        "starts": [
+          [
+            -0.12381,
+            0.09332
+          ],
+          [
+            0.14053,
+            0.09306
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 228.06,
+        "contact_ticks": [
+          11,
+          14
+        ],
+        "error_mm": [
+          11.2,
+          33.04
+        ],
+        "goals": [
+          [
+            -0.13223,
+            0.20535
+          ],
+          [
+            0.14825,
+            0.24127
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 111,
+        "starts": [
+          [
+            -0.144,
+            0.0844
+          ],
+          [
+            0.13516,
+            0.09711
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 253.24,
+        "contact_ticks": [
+          13,
+          16
+        ],
+        "error_mm": [
+          22.16,
+          44.21
+        ],
+        "goals": [
+          [
+            -0.16359,
+            0.23335
+          ],
+          [
+            0.15716,
+            0.20552
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 112,
+        "starts": [
+          [
+            -0.14497,
+            0.10195
+          ],
+          [
+            0.14277,
+            0.08045
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 178.69,
+        "contact_ticks": [
+          15,
+          10
+        ],
+        "error_mm": [
+          43.34,
+          6.61
+        ],
+        "goals": [
+          [
+            -0.14795,
+            0.22889
+          ],
+          [
+            0.12562,
+            0.21848
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 113,
+        "starts": [
+          [
+            -0.14616,
+            0.08392
+          ],
+          [
+            0.12576,
+            0.09587
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 151.99,
+        "contact_ticks": [
+          10,
+          8
+        ],
+        "error_mm": [
+          4.01,
+          9.46
+        ],
+        "goals": [
+          [
+            -0.12431,
+            0.21912
+          ],
+          [
+            0.1304,
+            0.23017
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 114,
+        "starts": [
+          [
+            -0.12907,
+            0.0837
+          ],
+          [
+            0.13327,
+            0.09831
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 230.66,
+        "contact_ticks": [
+          12,
+          12
+        ],
+        "error_mm": [
+          10.56,
+          36.83
+        ],
+        "goals": [
+          [
+            -0.15171,
+            0.21688
+          ],
+          [
+            0.14168,
+            0.23041
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 115,
+        "starts": [
+          [
+            -0.12974,
+            0.0957
+          ],
+          [
+            0.13615,
+            0.10135
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 189.79,
+        "contact_ticks": [
+          12,
+          9
+        ],
+        "error_mm": [
+          13.48,
+          9.33
+        ],
+        "goals": [
+          [
+            -0.14318,
+            0.23695
+          ],
+          [
+            0.13809,
+            0.23749
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 116,
+        "starts": [
+          [
+            -0.14352,
+            0.1028
+          ],
+          [
+            0.14689,
+            0.10472
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 210.24,
+        "contact_ticks": [
+          11,
+          16
+        ],
+        "error_mm": [
+          6.93,
+          37.92
+        ],
+        "goals": [
+          [
+            -0.12466,
+            0.21027
+          ],
+          [
+            0.14641,
+            0.21794
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 117,
+        "starts": [
+          [
+            -0.12525,
+            0.0841
+          ],
+          [
+            0.13771,
+            0.08937
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 200.2,
+        "contact_ticks": [
+          7,
+          17
+        ],
+        "error_mm": [
+          12.12,
+          50.5
+        ],
+        "goals": [
+          [
+            -0.12247,
+            0.22337
+          ],
+          [
+            0.13681,
+            0.22866
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "missed-target",
+        "seed": 118,
+        "starts": [
+          [
+            -0.1238,
+            0.10438
+          ],
+          [
+            0.12922,
+            0.0856
+          ]
+        ],
+        "success": false
+      },
+      {
+        "clearance_mm": 159.67,
+        "contact_ticks": [
+          8,
+          9
+        ],
+        "error_mm": [
+          11.05,
+          4.55
+        ],
+        "goals": [
+          [
+            -0.11185,
+            0.21768
+          ],
+          [
+            0.14608,
+            0.20218
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 119,
+        "starts": [
+          [
+            -0.12314,
+            0.09903
+          ],
+          [
+            0.14329,
+            0.08373
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 159.25,
+        "contact_ticks": [
+          10,
+          9
+        ],
+        "error_mm": [
+          8.56,
+          9.3
+        ],
+        "goals": [
+          [
+            -0.12238,
+            0.21467
+          ],
+          [
+            0.13043,
+            0.22508
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 120,
+        "starts": [
+          [
+            -0.1258,
+            0.08148
+          ],
+          [
+            0.12853,
+            0.097
+          ]
+        ],
+        "success": true
+      },
+      {
+        "clearance_mm": 164.51,
+        "contact_ticks": [
+          10,
+          9
+        ],
+        "error_mm": [
+          11.14,
+          7.55
+        ],
+        "goals": [
+          [
+            -0.12743,
+            0.22716
+          ],
+          [
+            0.14099,
+            0.22354
+          ]
+        ],
+        "off_target_ticks": 0,
+        "outcome": "success",
+        "seed": 121,
+        "starts": [
+          [
+            -0.13155,
+            0.08775
+          ],
+          [
+            0.14343,
+            0.0951
+          ]
+        ],
+        "success": true
+      }
+    ]
+  },
+  "groups": [
+    {
+      "median_worst_error_mm": 13.51,
+      "minimum_clearance_mm": 189.97,
+      "policy": "analytic",
+      "runs": 12,
+      "scenario": "nominal",
+      "scene_sha256": "cfe4111a7b60aa0208aad835f0b3d77e110f320daa42c5fdd4d3cb0f715e5473",
+      "success_ci95": [
+        0.6461,
+        0.9851
+      ],
+      "successes": 11
+    },
+    {
+      "median_worst_error_mm": 26.39,
+      "minimum_clearance_mm": 158.07,
+      "policy": "clone-small",
+      "runs": 12,
+      "scenario": "nominal",
+      "scene_sha256": "cfe4111a7b60aa0208aad835f0b3d77e110f320daa42c5fdd4d3cb0f715e5473",
+      "success_ci95": [
+        0.1933,
+        0.6805
+      ],
+      "successes": 5
+    },
+    {
+      "median_worst_error_mm": 17.39,
+      "minimum_clearance_mm": 183.29,
+      "policy": "clone-full",
+      "runs": 12,
+      "scenario": "nominal",
+      "scene_sha256": "cfe4111a7b60aa0208aad835f0b3d77e110f320daa42c5fdd4d3cb0f715e5473",
+      "success_ci95": [
+        0.6461,
+        0.9851
+      ],
+      "successes": 11
+    },
+    {
+      "median_worst_error_mm": 11.11,
+      "minimum_clearance_mm": 182.15,
+      "policy": "analytic",
+      "runs": 12,
+      "scenario": "wide",
+      "scene_sha256": "d6e730d3c703cad1722b3baa24296b47d11db8c77f476c4787d8559b8f1f4481",
+      "success_ci95": [
+        0.7575,
+        1.0
+      ],
+      "successes": 12
+    },
+    {
+      "median_worst_error_mm": 34.94,
+      "minimum_clearance_mm": 151.99,
+      "policy": "clone-small",
+      "runs": 12,
+      "scenario": "wide",
+      "scene_sha256": "d6e730d3c703cad1722b3baa24296b47d11db8c77f476c4787d8559b8f1f4481",
+      "success_ci95": [
+        0.1933,
+        0.6805
+      ],
+      "successes": 5
+    },
+    {
+      "median_worst_error_mm": 11.29,
+      "minimum_clearance_mm": 178.75,
+      "policy": "clone-full",
+      "runs": 12,
+      "scenario": "wide",
+      "scene_sha256": "d6e730d3c703cad1722b3baa24296b47d11db8c77f476c4787d8559b8f1f4481",
+      "success_ci95": [
+        0.552,
+        0.953
+      ],
+      "successes": 10
+    },
+    {
+      "median_worst_error_mm": 7.5,
+      "minimum_clearance_mm": 197.59,
+      "policy": "analytic",
+      "runs": 12,
+      "scenario": "shift",
+      "scene_sha256": "79cbf0a461f63ce2006f35127cb84ad3ce04921316ea0dc76d75200e30c82152",
+      "success_ci95": [
+        0.552,
+        0.953
+      ],
+      "successes": 10
+    },
+    {
+      "median_worst_error_mm": 12.3,
+      "minimum_clearance_mm": 210.12,
+      "policy": "clone-small",
+      "runs": 12,
+      "scenario": "shift",
+      "scene_sha256": "79cbf0a461f63ce2006f35127cb84ad3ce04921316ea0dc76d75200e30c82152",
+      "success_ci95": [
+        0.4677,
+        0.9111
+      ],
+      "successes": 9
+    },
+    {
+      "median_worst_error_mm": 8.28,
+      "minimum_clearance_mm": 199.26,
+      "policy": "clone-full",
+      "runs": 12,
+      "scenario": "shift",
+      "scene_sha256": "79cbf0a461f63ce2006f35127cb84ad3ce04921316ea0dc76d75200e30c82152",
+      "success_ci95": [
+        0.552,
+        0.953
+      ],
+      "successes": 10
+    }
+  ],
+  "links_m": [
+    0.21,
+    0.22
+  ],
+  "mujoco": "3.3.7",
+  "physics_dt": 0.004,
+  "puck_radius_m": 0.026,
+  "replay_dt": 0.04,
+  "scenarios": {
+    "nominal": {
+      "delay_steps": 0,
+      "friction": 0.22,
+      "grid_points": 3485,
+      "half_spacing": 0.245,
+      "label": "Nominal",
+      "mass": 0.055,
+      "shared_points": 518
+    },
+    "shift": {
+      "delay_steps": 5,
+      "friction": 0.09,
+      "grid_points": 3485,
+      "half_spacing": 0.245,
+      "label": "Low friction + 100 ms lag",
+      "mass": 0.09,
+      "shared_points": 518
+    },
+    "wide": {
+      "delay_steps": 0,
+      "friction": 0.22,
+      "grid_points": 3485,
+      "half_spacing": 0.32,
+      "label": "Wide mounts",
+      "mass": 0.055,
+      "shared_points": 198
+    }
+  },
+  "seeds": [
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121
+  ],
+  "settle_seconds": 0.48,
+  "success_limit_mm": 26.0,
+  "tip_radius_m": 0.014
+}

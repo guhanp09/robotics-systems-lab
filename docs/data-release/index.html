@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Audit a versioned snapshot of physical ALOHA arm data and simulated manipulator telemetry with independently checked timesteps, units, frames and joint schemas.">
+  <title>Robot Dataset Release · Guhan Purushothaman</title>
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module" src="../assets/site.js"></script>
+</head>
+<body data-page="data-release" data-base="../">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="identity" href="../"><span class="brand" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Guhan Purushothaman</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="projects-link" href="../#projects">Projects</a>
+        <a class="git-link" href="https://github.com/guhanp09/robotics-systems-lab">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell bottom-gap">
+    <div class="project-header">
+    <a class="breadcrumb" href="../#projects"><span aria-hidden="true">←</span> All projects</a>
+    <h1>Robot Dataset Release</h1>
+    <p class="deck">Harmonize physical ALOHA logs and MuJoCo telemetry into a versioned snapshot with an embodiment registry, explicit units and an independent audit.</p>
+    <div class="metrics" aria-label="Project results"><div class="metric"><strong id="release-frames">—</strong><span>Validated frames</span></div><div class="metric"><strong id="release-episodes">—</strong><span>Episodes in snapshot</span></div><div class="metric"><strong id="release-embodiments">—</strong><span>Embodiments at 50 Hz and 25 Hz</span></div></div>
+  </div>
+    <div class="workbench">
+      <section class="dark stage" aria-label="Snapshot audit results">
+        <div class="stage-header"><span class="stage-title"><i class="indicator"></i>Snapshot audit</span><span class="stage-meta" id="release-id">Loading manifest</span></div>
+        <div class="audit-stage">
+          <ul id="audit-steps" class="audit-steps" aria-label="Validation checks"></ul>
+          <p id="audit-summary" class="audit-summary" aria-live="polite">Loading checks</p>
+        </div>
+      </section>
+      <aside class="control-panel">
+        <h2>Test a release case</h2>
+        <div class="controls">
+          <label class="field"><span>Candidate snapshot</span><select id="fault" disabled>
+            <option value="clean">Clean sample</option>
+            <option value="timestamp-gap">Timestamp gap</option>
+            <option value="duplicate-frame">Duplicate frame</option>
+            <option value="wrong-embodiment">Unknown embodiment</option>
+            <option value="wrong-rate">Wrong sampling rate</option>
+            <option value="short-joint-vector">Truncated joint vector</option>
+            <option value="missing-pose">Missing frame coordinates</option>
+          </select></label>
+          <button id="run-audit" class="button primary" type="button" disabled>Run audit <span aria-hidden="true">→</span></button>
+        </div>
+        <p class="readout-copy">Replay the independent validator’s output on a 12-frame slice with one injected fault.</p>
+      </aside>
+    </div>
+    <div id="page-error" class="error-state" role="alert" hidden></div>
+    <section class="body-block">
+      <h2>Inspect a frame conversion</h2>
+      <p>The simulated export is encoded in milliseconds, degrees, and fixture millimetres. Its adapter restores seconds, radians, and world coordinates. ALOHA recordings keep the measured joint vectors and their 50 Hz episode clock.</p>
+      <div class="surface" style="margin-top:14px">
+        <label class="label-inline" for="frame">Example frame <output id="frame-text" for="frame">0</output></label>
+        <input id="frame" type="range" min="0" max="11" value="0" disabled>
+      </div>
+      <div class="sample-pair">
+        <article class="surface"><h3>Fixture export</h3><pre id="raw-frame"></pre></article>
+        <article class="surface"><h3>Canonical snapshot</h3><pre id="canonical-frame"></pre></article>
+      </div>
+    </section>
+    <section class="body-block">
+      <h2>Reproduce the release</h2>
+      <div class="methods">
+        <article><h3>Source provenance</h3><p><a id="aloha-source" href="https://huggingface.co/datasets/lerobot/aloha_static_tape">Pinned ALOHA dataset</a> and hashed MuJoCo export. The public source supplies the physical recording.</p></article>
+        <article><h3>Release contract</h3><p>Independent Parquet re-read checks schema, joint dimensions, time grid, frame completeness and composition. <a href="https://github.com/guhanp09/robotics-systems-lab/blob/main/robotics_lab/audit.py">Inspect the validator</a>.</p></article>
+        <article><h3>Manifest</h3><p><a href="../data/release.json">Open schema, source hashes, and audit output</a>. The release hash ties the manifest to the regenerated snapshot.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner"><span>Guhan Purushothaman · IIT Madras · Mechanical Engineering</span><a href="https://github.com/guhanp09/robotics-systems-lab">Source on GitHub <span aria-hidden="true">↗</span></a></div>
+  </footer>
+</body>
+</html>

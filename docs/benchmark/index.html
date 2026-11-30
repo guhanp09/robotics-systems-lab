@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Replay measured MuJoCo trajectories across two behavior-cloned inverse-kinematics checkpoints, an analytic baseline, and three perturbation conditions.">
+  <title>Manipulation Bench · Guhan Purushothaman</title>
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module" src="../assets/site.js"></script>
+</head>
+<body data-page="benchmark" data-base="../">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="identity" href="../"><span class="brand" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Guhan Purushothaman</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="projects-link" href="../#projects">Projects</a>
+        <a class="git-link" href="https://github.com/guhanp09/robotics-systems-lab">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell bottom-gap">
+    <div class="project-header">
+    <a class="breadcrumb" href="../#projects"><span aria-hidden="true">←</span> All projects</a>
+    <h1>Manipulation Bench</h1>
+    <p class="deck">A paired MuJoCo benchmark for two arms pushing a disk each. Inspect how joint policy, mount spacing, and delayed observations change the outcome.</p>
+    <div class="metrics" aria-label="Project results"><div class="metric"><strong id="rollout-count">—</strong><span>Seeded rollouts</span></div><div class="metric"><strong id="checkpoint-count">—</strong><span>Learned checkpoints + analytic baseline</span></div><div class="metric"><strong id="success-radius">—</strong><span>Target tolerance per disk</span></div></div>
+  </div>
+    <div class="workbench">
+      <section class="dark stage" aria-label="MuJoCo playback">
+        <div class="stage-header"><span class="stage-title"><i class="indicator"></i>Recorded simulation</span><span class="stage-meta" id="sim-meta">MuJoCo</span></div>
+        <canvas id="motion" class="plot motion" role="img" aria-label="MuJoCo rollout with two arm-link trajectories, disk positions and goal rings.">MuJoCo rollout. Compare all trials in the results table below.</canvas>
+        <div class="stage-footer">
+          <div class="transport">
+            <button id="play" type="button" disabled>Play</button>
+            <input id="time" type="range" min="0" max="100" value="0" aria-label="Replay time" disabled>
+            <output id="time-label" class="stage-meta" for="time">0.00 s</output>
+          </div>
+        </div>
+      </section>
+      <aside class="control-panel">
+        <h2>Choose a trial</h2>
+        <div class="controls">
+          <label class="field"><span>Condition</span><select id="condition" disabled></select></label>
+          <label class="field"><span>Policy</span><select id="policy" disabled></select></label>
+          <label class="field"><span>Matched seed</span><select id="seed" disabled></select></label>
+        </div>
+        <div class="readout" aria-live="polite">
+          <p id="outcome" class="readout-title">Loading trial</p>
+          <p id="trial-stats" class="readout-copy"></p>
+          <p id="condition-description" class="readout-copy"></p>
+        </div>
+      </aside>
+    </div>
+    <div id="page-error" class="error-state" role="alert" hidden></div>
+    <section class="body-block">
+      <h2>Compare checkpoints</h2>
+      <p>Every policy sees the same initial disk poses and targets per condition. A trial passes when both disks stay within the target radius for the final 0.48 seconds.</p>
+      <div class="matrix"><table>
+        <thead><tr><th scope="col">Condition</th><th scope="col">Policy</th><th scope="col">Passes</th><th scope="col">95% Wilson interval</th><th scope="col">Median worst error</th></tr></thead>
+        <tbody id="benchmark-rows"></tbody>
+      </table></div>
+    </section>
+    <section class="body-block">
+      <h2>Study mount spacing</h2>
+      <p>Drag the mounts apart to see how the shared reachable area changes. Green grid cells are within both planar workspaces.</p>
+      <div class="workspace-panel">
+        <canvas id="workspace" class="plot dark" role="img" aria-label="Shared workspace grid for the two planar arms."></canvas>
+        <div class="surface">
+          <label class="label-inline" for="spacing">Mount separation <output id="spacing-value" for="spacing">490 mm</output></label>
+          <input type="range" id="spacing" min="400" max="720" value="490" step="5" disabled>
+          <p id="reach-result" aria-live="polite">Loading workspace</p>
+          <p>The grid measures geometric reach. The replay reports tool-to-tool clearance along each evaluated trajectory.</p>
+        </div>
+      </div>
+    </section>
+    <section class="body-block">
+      <h2>Reproduce the benchmark</h2>
+      <div class="methods">
+        <article><h3>Policy</h3><p>A shared push controller uses analytic IK or a learned Cartesian-to-joint map. Both learned maps fit demonstrations from an analytic teacher.</p></article>
+        <article><h3>Scene</h3><p>Headless MuJoCo steps contact physics and records paired outcomes, contacts and trajectories. <a href="https://github.com/guhanp09/robotics-systems-lab/tree/main/models">Inspect MJCF and URDF assets</a>. <a href="../data/asset-preflight.json">See the kinematic parity checks</a>.</p></article>
+        <article><h3>Results</h3><p><a href="../data/benchmark.json">Download scored trials</a> or <a href="https://github.com/guhanp09/robotics-systems-lab/blob/main/robotics_lab/simulation.py">read the benchmark implementation</a>.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner"><span>Guhan Purushothaman · IIT Madras · Mechanical Engineering</span><a href="https://github.com/guhanp09/robotics-systems-lab">Source on GitHub <span aria-hidden="true">↗</span></a></div>
+  </footer>
+</body>
+</html>

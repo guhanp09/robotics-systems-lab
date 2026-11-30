@@ -1,0 +1,55 @@
+<mujoco model="dual_planar_push">
+  <compiler angle="radian" autolimits="true"/>
+  <option timestep="0.004" integrator="implicitfast" iterations="45"/>
+  <default>
+    <joint damping=".08" armature=".008"/>
+    <geom solref=".012 1"/>
+  </default>
+  <worldbody>
+    <light pos="0 0 1.8"/>
+    <geom name="table" type="plane" size="1 1 .1"
+          friction="0.22 .003 .0001" rgba=".15 .19 .20 1"/>
+    <body name="left_upper" pos="-0.32 -0.09 .045">
+      <joint name="left_shoulder" type="hinge" axis="0 0 1" range="-3.14 3.14"/>
+      <geom type="capsule" fromto="0 0 0 0.21 0 0" size=".015" mass=".20"
+            contype="0" conaffinity="0" rgba="0.30 0.91 0.66 1"/>
+      <body name="left_lower" pos="0.21 0 0">
+        <joint name="left_elbow" type="hinge" axis="0 0 1" range="-2.95 2.95"/>
+        <geom type="capsule" fromto="0 0 0 0.22 0 0" size=".012" mass=".16"
+              contype="0" conaffinity="0" rgba="0.30 0.91 0.66 1"/>
+        <geom name="left_tip_geom" type="cylinder" pos="0.22 0 -.02"
+              size="0.014 .017" mass=".018" friction=".16 .002 .0001" rgba="0.30 0.91 0.66 1"/>
+        <site name="left_tip" pos="0.22 0 0" size=".004"/>
+      </body>
+    </body>
+    <body name="left_puck" pos="-0.13 .072 .012">
+      <freejoint name="left_free"/>
+      <geom name="left_puck_geom" type="cylinder" size="0.026 .012"
+            mass="0.055" friction="0.22 .003 .0001" rgba="0.30 0.91 0.66 1"/>
+    </body>
+    <body name="right_upper" pos="0.32 -0.09 .045">
+      <joint name="right_shoulder" type="hinge" axis="0 0 1" range="-3.14 3.14"/>
+      <geom type="capsule" fromto="0 0 0 0.21 0 0" size=".015" mass=".20"
+            contype="0" conaffinity="0" rgba="0.95 0.68 0.32 1"/>
+      <body name="right_lower" pos="0.21 0 0">
+        <joint name="right_elbow" type="hinge" axis="0 0 1" range="-2.95 2.95"/>
+        <geom type="capsule" fromto="0 0 0 0.22 0 0" size=".012" mass=".16"
+              contype="0" conaffinity="0" rgba="0.95 0.68 0.32 1"/>
+        <geom name="right_tip_geom" type="cylinder" pos="0.22 0 -.02"
+              size="0.014 .017" mass=".018" friction=".16 .002 .0001" rgba="0.95 0.68 0.32 1"/>
+        <site name="right_tip" pos="0.22 0 0" size=".004"/>
+      </body>
+    </body>
+    <body name="right_puck" pos="0.13 .072 .012">
+      <freejoint name="right_free"/>
+      <geom name="right_puck_geom" type="cylinder" size="0.026 .012"
+            mass="0.055" friction="0.22 .003 .0001" rgba="0.95 0.68 0.32 1"/>
+    </body>
+  </worldbody>
+  <actuator>
+    <position joint="left_shoulder" kp="240" kv="9" forcerange="-8 8"/>
+<position joint="left_elbow" kp="240" kv="9" forcerange="-8 8"/>
+<position joint="right_shoulder" kp="240" kv="9" forcerange="-8 8"/>
+<position joint="right_elbow" kp="240" kv="9" forcerange="-8 8"/>
+  </actuator>
+</mujoco>

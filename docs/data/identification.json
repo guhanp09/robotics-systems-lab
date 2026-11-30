@@ -1,0 +1,178 @@
+{
+  "baseline_rmse_deg": 1.619,
+  "dataset": "https://huggingface.co/datasets/lerobot/aloha_static_tape/tree/92955878beb0da15eee5d4d869841577f87e903e",
+  "fit_episodes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "fit_frames": 24500,
+  "joints": [
+    {
+      "alpha": 0.3224321424432675,
+      "baseline_rmse_deg": 0.724,
+      "bias_rad_per_sample": -0.0004351113349001296,
+      "delay_samples": 2,
+      "effective_tau_ms": 51.38,
+      "joint": "left_waist",
+      "model_rmse_deg": 0.187
+    },
+    {
+      "alpha": 0.15599137876777106,
+      "baseline_rmse_deg": 1.379,
+      "bias_rad_per_sample": 0.0013492840808638877,
+      "delay_samples": 0,
+      "effective_tau_ms": 117.93,
+      "joint": "left_shoulder",
+      "model_rmse_deg": 0.808
+    },
+    {
+      "alpha": 0.2070540945903322,
+      "baseline_rmse_deg": 1.247,
+      "bias_rad_per_sample": 0.0029997601546538585,
+      "delay_samples": 1,
+      "effective_tau_ms": 86.21,
+      "joint": "left_elbow",
+      "model_rmse_deg": 0.228
+    },
+    {
+      "alpha": 0.38912720683143476,
+      "baseline_rmse_deg": 1.148,
+      "bias_rad_per_sample": -0.00017840131958176834,
+      "delay_samples": 2,
+      "effective_tau_ms": 40.58,
+      "joint": "left_forearm_roll",
+      "model_rmse_deg": 0.133
+    },
+    {
+      "alpha": 0.26031652986511744,
+      "baseline_rmse_deg": 0.844,
+      "bias_rad_per_sample": 0.002066107511686235,
+      "delay_samples": 1,
+      "effective_tau_ms": 66.33,
+      "joint": "left_wrist_angle",
+      "model_rmse_deg": 0.133
+    },
+    {
+      "alpha": 0.5697443652386859,
+      "baseline_rmse_deg": 1.328,
+      "bias_rad_per_sample": -0.00042759775610610193,
+      "delay_samples": 2,
+      "effective_tau_ms": 23.71,
+      "joint": "left_wrist_rotate",
+      "model_rmse_deg": 0.135
+    },
+    {
+      "alpha": 0.21023091019793366,
+      "baseline_rmse_deg": 1.282,
+      "bias_rad_per_sample": 0.0004447691924677443,
+      "delay_samples": 1,
+      "effective_tau_ms": 84.74,
+      "joint": "right_waist",
+      "model_rmse_deg": 0.399
+    },
+    {
+      "alpha": 0.24765180014032118,
+      "baseline_rmse_deg": 2.629,
+      "bias_rad_per_sample": 0.006309350522535377,
+      "delay_samples": 2,
+      "effective_tau_ms": 70.28,
+      "joint": "right_shoulder",
+      "model_rmse_deg": 0.684
+    },
+    {
+      "alpha": 0.25145202953542045,
+      "baseline_rmse_deg": 2.146,
+      "bias_rad_per_sample": 0.0049015220110016,
+      "delay_samples": 1,
+      "effective_tau_ms": 69.06,
+      "joint": "right_elbow",
+      "model_rmse_deg": 0.261
+    },
+    {
+      "alpha": 0.2599579379416072,
+      "baseline_rmse_deg": 1.83,
+      "bias_rad_per_sample": -0.0006125266598028571,
+      "delay_samples": 1,
+      "effective_tau_ms": 66.43,
+      "joint": "right_forearm_roll",
+      "model_rmse_deg": 0.201
+    },
+    {
+      "alpha": 0.2640721577313681,
+      "baseline_rmse_deg": 2.347,
+      "bias_rad_per_sample": 0.0006709099153651135,
+      "delay_samples": 1,
+      "effective_tau_ms": 65.23,
+      "joint": "right_wrist_angle",
+      "model_rmse_deg": 0.314
+    },
+    {
+      "alpha": 0.35524803411524514,
+      "baseline_rmse_deg": 1.295,
+      "bias_rad_per_sample": 6.183595175088152e-05,
+      "delay_samples": 1,
+      "effective_tau_ms": 45.57,
+      "joint": "right_wrist_rotate",
+      "model_rmse_deg": 0.127
+    }
+  ],
+  "model_rmse_deg": 0.37,
+  "paired_improvement_ci_deg": [
+    1.194,
+    1.304
+  ],
+  "sample_hz": 50,
+  "test_episodes": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "test_frames": 7000,
+  "validation_episodes": [
+    35,
+    36,
+    37,
+    38,
+    39
+  ]
+}

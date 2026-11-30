@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare a first-order joint-response model with public physical ALOHA observations and commanded positions on ten held-out bimanual episodes.">
+  <title>Arm System Identification · Guhan Purushothaman</title>
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module" src="../assets/site.js"></script>
+</head>
+<body data-page="system-id" data-base="../">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="identity" href="../"><span class="brand" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Guhan Purushothaman</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="projects-link" href="../#projects">Projects</a>
+        <a class="git-link" href="https://github.com/guhanp09/robotics-systems-lab">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell bottom-gap">
+    <div class="project-header">
+    <a class="breadcrumb" href="../#projects"><span aria-hidden="true">←</span> All projects</a>
+    <h1>Arm System Identification</h1>
+    <p class="deck">Estimate joint response from public bimanual ALOHA recordings. Replay held-out commands and compare the predicted motion with physical encoder measurements.</p>
+    <div class="metrics" aria-label="Project results"><div class="metric"><strong id="baseline-rmse">—</strong><span>Instantaneous-command RMSE</span></div><div class="metric"><strong id="identified-rmse">—</strong><span>Identified-model RMSE</span></div><div class="metric"><strong id="test-episodes">—</strong><span>Held-out physical episodes</span></div></div>
+  </div>
+    <div class="workbench">
+      <section class="dark stage chart-stage" aria-label="Measured and modeled joint position">
+        <div class="stage-header"><span class="stage-title"><i class="indicator"></i>Held-out joint trace</span><span class="stage-meta chart-status" id="chart-position">Encoder angle in degrees</span></div>
+        <canvas id="response-chart" class="plot chart" role="img" aria-label="Measured, commanded, and predicted angle of a selected ALOHA joint over time. Use the time slider to inspect values."></canvas>
+        <div class="stage-footer">
+          <div class="legend checkbox-legend">
+            <label><input type="checkbox" id="measured" checked disabled><i class="swatch"></i>Measured</label>
+            <label><input type="checkbox" id="command" checked disabled><i class="swatch grey"></i>Command</label>
+            <label><input type="checkbox" id="model" checked disabled><i class="swatch amber"></i>Model</label>
+          </div>
+        </div>
+      </section>
+      <aside class="control-panel">
+        <h2>Explore a joint</h2>
+        <div class="controls">
+          <label class="field"><span>Test episode</span><select id="episode" disabled></select></label>
+          <label class="field"><span>Joint</span><select id="axis" disabled></select></label>
+          <label class="field"><span>Inspect time <output id="trace-time-value" for="trace-time">0.00 s</output></span><input id="trace-time" type="range" min="0" max="175" value="65" disabled></label>
+        </div>
+        <div class="readout" aria-live="polite">
+          <p id="joint-result" class="readout-title">Loading analysis</p>
+          <p id="joint-parameters" class="readout-copy"></p>
+          <p id="point-values" class="readout-copy"></p>
+        </div>
+      </aside>
+    </div>
+    <div id="page-error" class="error-state" role="alert" hidden></div>
+    <section class="body-block">
+      <h2>Read the test results</h2>
+      <p id="holdout-note">The first recorded position initializes each replay. Subsequent positions come from the command stream and the identified delay and gain.</p>
+      <div class="matrix"><table>
+        <thead><tr><th scope="col">Joint</th><th scope="col">Command RMSE</th><th scope="col">Model RMSE</th><th scope="col">Delay</th><th scope="col">Time constant</th></tr></thead>
+        <tbody id="joint-rows"></tbody>
+      </table></div>
+    </section>
+    <section class="body-block">
+      <h2>Reproduce the fit</h2>
+      <div class="methods">
+        <article><h3>Episode splits</h3><p>Fit on episodes 0–34, select delay on 35–39, and score on 40–49. The dataset clock supplies nominal 20 ms intervals.</p></article>
+        <article><h3>Scope</h3><p>The reduced joint-tracking model summarizes the behavior of the recorded feedback loops. It uses twelve rotational joints and excludes the grippers.</p></article>
+        <article><h3>Evidence</h3><p><a href="../data/identification.json">Open parameters and metrics</a>, <a href="https://github.com/guhanp09/robotics-systems-lab/blob/main/robotics_lab/identification.py">inspect the fitting code</a>, or <a id="aloha-source" href="https://huggingface.co/datasets/lerobot/aloha_static_tape">view the data source</a>. <a href="../data/ALOHA_ATTRIBUTION.md">Data attribution</a>.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner"><span>Guhan Purushothaman · IIT Madras · Mechanical Engineering</span><a href="https://github.com/guhanp09/robotics-systems-lab">Source on GitHub <span aria-hidden="true">↗</span></a></div>
+  </footer>
+</body>
+</html>

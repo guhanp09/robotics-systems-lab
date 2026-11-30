@@ -1,0 +1,813 @@
+{
+  "audit": {
+    "by_embodiment": {
+      "aloha-static": {
+        "episode_count": 50,
+        "max_clock_error_ms": 0.0004578,
+        "row_count": 35000
+      },
+      "bench-planar-2r": {
+        "episode_count": 12,
+        "max_clock_error_ms": 0.0,
+        "row_count": 1212
+      }
+    },
+    "issues": [],
+    "sha256": "6415c5b86bd384f4369f89c7d3fc15dc889637854f80da9ceda3a5d35d355437",
+    "snapshot_bytes": 941451
+  },
+  "fault_results": {
+    "clean": [],
+    "duplicate-frame": [
+      {
+        "code": "frame-sequence",
+        "first": "sim/110:3",
+        "hits": 1
+      },
+      {
+        "code": "timestamp-grid",
+        "first": "sim/110:3",
+        "hits": 1
+      }
+    ],
+    "missing-pose": [
+      {
+        "code": "world-frame",
+        "first": "sim/110:0",
+        "hits": 1
+      }
+    ],
+    "short-joint-vector": [
+      {
+        "code": "joint-vector",
+        "first": "sim/110:0",
+        "hits": 1
+      }
+    ],
+    "timestamp-gap": [
+      {
+        "code": "timestamp-grid",
+        "first": "sim/110:4",
+        "hits": 1
+      }
+    ],
+    "wrong-embodiment": [
+      {
+        "code": "unknown-embodiment",
+        "first": "sim/110:0",
+        "hits": 1
+      },
+      {
+        "code": "mixed-lineage",
+        "first": "sim/110:1",
+        "hits": 11
+      }
+    ],
+    "wrong-rate": [
+      {
+        "code": "sample-rate",
+        "first": "sim/110:0",
+        "hits": 1
+      }
+    ]
+  },
+  "registry": {
+    "aloha-static": {
+      "clock": "episode-relative nominal sample time",
+      "evidence": "physical recording",
+      "joint_names": [
+        "left_waist",
+        "left_shoulder",
+        "left_elbow",
+        "left_forearm_roll",
+        "left_wrist_angle",
+        "left_wrist_rotate",
+        "right_waist",
+        "right_shoulder",
+        "right_elbow",
+        "right_forearm_roll",
+        "right_wrist_angle",
+        "right_wrist_rotate"
+      ],
+      "sample_hz": 50,
+      "world_xy": false
+    },
+    "bench-planar-2r": {
+      "clock": "simulation time",
+      "evidence": "MuJoCo simulation",
+      "joint_names": [
+        "left_shoulder",
+        "left_elbow",
+        "right_shoulder",
+        "right_elbow"
+      ],
+      "sample_hz": 25,
+      "world_xy": true
+    }
+  },
+  "release_id": "v1.0.0+6415c5b86bd3",
+  "sample_records": [
+    {
+      "canonical": {
+        "command_rad": [
+          1.9778943,
+          -2.3574617,
+          1.0552505,
+          2.4180613
+        ],
+        "embodiment": "bench-planar-2r",
+        "episode": "sim/110",
+        "frame_index": 0,
+        "position_rad": [
+          1.9778943,
+          -2.3574617,
+          1.0552505,
+          2.4180613
+        ],
+        "sample_hz": 25,
+        "source": "mujoco-nominal-analytic",
+        "time_s": 0.0,
+        "world_xy_m": [
+          -0.12380720000000003,
+          0.0933234,
+          0.1405256,
+          0.0930578
+        ]
+      },
+      "raw": {
+        "command_deg": [
+          113.3249957129823,
+          -135.07260577373623,
+          60.46139997906988,
+          138.54470709391722
+        ],
+        "episode": "sim/110",
+        "fixture_xy_mm": [
+          [
+            153.3234,
+            273.8072
+          ],
+          [
+            153.0578,
+            9.474399999999994
+          ]
+        ],
+        "frame_index": 0,
+        "position_deg": [
+          113.3249957129823,
+          -135.07260577373623,
+          60.46139997906988,
+          138.54470709391722
+        ],
+        "time_ms": 0
+      }
+    },
+    {
+      "canonical": {
+        "command_rad": [
+          1.9757022,
+          -2.3258538000000004,
+          1.0160656,
+          2.4109331
+        ],
+        "embodiment": "bench-planar-2r",
+        "episode": "sim/110",
+        "frame_index": 1,
+        "position_rad": [
+          1.9767408,
+          -2.340276,
+          1.033988,
+          2.4142312000000006
+        ],
+        "sample_hz": 25,
+        "source": "mujoco-nominal-analytic",
+        "time_s": 0.04,
+        "world_xy_m": [
+          -0.12380720000000003,
+          0.0933234,
+          0.1405256,
+          0.0930578
+        ]
+      },
+      "raw": {
+        "command_deg": [
+          113.19939763471167,
+          -133.26160650446468,
+          58.21627058842769,
+          138.13629131839204
+        ],
+        "episode": "sim/110",
+        "fixture_xy_mm": [
+          [
+            153.3234,
+            273.8072
+          ],
+          [
+            153.0578,
+            9.474399999999994
+          ]
+        ],
+        "frame_index": 1,
+        "position_deg": [
+          113.25890503131396,
+          -134.08793769575823,
+          59.24314846717296,
+          138.32525852880417
+        ],
+        "time_ms": 40
+      }
+    },
+    {
+      "canonical": {
+        "command_rad": [
+          1.9730826,
+          -2.300318,
+          0.9785881000000001,
+          2.4023744
+        ],
+        "embodiment": "bench-planar-2r",
+        "episode": "sim/110",
+        "frame_index": 2,
+        "position_rad": [
+          1.9745382000000002,
+          -2.315628,
+          1.0012017,
+          2.4073433
+        ],
+        "sample_hz": 25,
+        "source": "mujoco-nominal-analytic",
+        "time_s": 0.08,
+        "world_xy_m": [
+          -0.12380720000000003,
+          0.0933234,
+          0.1405256,
+          0.0930578
+        ]
+      },
+      "raw": {
+        "command_deg": [
+          113.0493056106992,
+          -131.7985129379745,
+          56.068968011726156,
+          137.64591393027342
+        ],
+        "episode": "sim/110",
+        "fixture_xy_mm": [
+          [
+            153.3234,
+            273.8072
+          ],
+          [
+            153.0578,
+            9.474399999999994
+          ]
+        ],
+        "frame_index": 2,
+        "position_deg": [
+          113.13270534735845,
+          -132.67571132231978,
+          57.36463185132319,
+          137.930610929096
+        ],
+        "time_ms": 80
+      }
+    },
+    {
+      "canonical": {
+        "command_rad": [
+          1.9730826,
+          -2.300318,
+          0.9749085,
+          2.4014337
+        ],
+        "embodiment": "bench-planar-2r",
+        "episode": "sim/110",
+        "frame_index": 3,
+        "position_rad": [
+          1.9735366,
+          -2.30509,
+          0.9830177,
+          2.4032806
+        ],
+        "sample_hz": 25,
+        "source": "mujoco-nominal-analytic",
+        "time_s": 0.12,
+        "world_xy_m": [
+          -0.12380720000000003,
+          0.0933234,
+          0.1405256,
+          0.0930578
+        ]
+      },
+      "raw": {
+        "command_deg": [
+          113.0493056106992,
+          -131.7985129379745,
+          55.858142461429814,
+          137.59201579048548
+        ],
+        "episode": "sim/110",
+        "fixture_xy_mm": [
+          [
+            153.3234,
+            273.8072
+          ],
+          [
+            153.0578,
+            9.474399999999994
+          ]
+        ],
+        "frame_index": 3,
+        "position_deg": [
+          113.07531789459814,
+          -132.07192839781092,
+          56.3227653966573,
+          137.6978353656682
+        ],
+        "time_ms": 120
+      }
+    },
+    {
+      "canonical": {
+        "command_rad": [
+          1.9730826,
+          -2.300318,
+          0.9749085,
+          2.4014337
+        ],
+        "embodiment": "bench-planar-2r",
+        "episode": "sim/110",
+        "frame_index": 4,
+        "position_rad": [
+          1.9732245000000002,
+          -2.3018053,
+          0.9773843,
+          2.4020065
+        ],
+        "sample_hz": 25,
+        "source": "mujoco-nominal-analytic",
+        "time_s": 0.16,
+        "world_xy_m": [
+          -0.12380720000000003,
+          0.0933234,
+          0.1405256,
+          0.0930578
+        ]
+      },
+      "raw": {
+        "command_deg": [
+          113.0493056106992,
+          -131.7985129379745,
+          55.858142461429814,
+          137.59201579048548
+        ],
+        "episode": "sim/110",
+        "fixture_xy_mm": [
+          [
+            153.3234,
+            273.8072
+          ],
+          [
+            153.0578,
+            9.474399999999994
+          ]
+        ],
+        "frame_index": 4,
+        "position_deg": [
+          113.05743588181211,
+          -131.8837289508443,
+          55.99999535234831,
+          137.62483481299057
+        ],
+        "time_ms": 160
+      }
+    },
+    {
+      "canonical": {
+        "command_rad": [
+          1.9730826,
+          -2.300318,
+          0.9749085,
+          2.4014337
+        ],
+        "embodiment": "bench-planar-2r",
+        "episode": "sim/110",
+        "frame_index": 5,
+        "position_rad": [
+          1.973127,
+          -2.3007816,
+          0.9756643,
+          2.4016114
+        ],
+        "sample_hz": 25,
+        "source": "mujoco-nominal-analytic",
+        "time_s": 0.2,
+        "world_xy_m": [
+          -0.12380720000000003,
+          0.0933234,
+          0.1405256,
+          0.0930578
+        ]
+      },
+      "raw": {
+        "command_deg": [
+          113.0493056106992,
+          -131.7985129379745,
+          55.858142461429814,
+          137.59201579048548
+        ],
+        "episode": "sim/110",
+        "fixture_xy_mm": [
+          [
+            153.3234,
+            273.8072
+          ],
+          [
+            153.0578,
+            9.474399999999994
+          ]
+        ],
+        "frame_index": 5,
+        "position_deg": [
+          113.05184954330959,
+          -131.82507526135677,
+          55.901446611585804,
+          137.60219725050496
+        ],
+        "time_ms": 200
+      }
+    },
+    {
+      "canonical": {
+        "command_rad": [
+          1.9730826,
+          -2.300318,
+          0.9749085,
+          2.4014337
+        ],
+        "embodiment": "bench-planar-2r",
+        "episode": "sim/110",
+        "frame_index": 6,
+        "position_rad": [
+          1.9730965,
+          -2.3004625,
+          0.9751392,
+          2.4014889
+        ],
+        "sample_hz": 25,
+        "source": "mujoco-nominal-analytic",
+        "time_s": 0.24,
+        "world_xy_m": [
+          -0.12380720000000003,
+          0.0933234,
+          0.1405256,
+          0.0930578
+        ]
+      },
+      "raw": {
+        "command_deg": [
+          113.0493056106992,
+          -131.7985129379745,
+          55.858142461429814,
+          137.59201579048548
+        ],
+        "episode": "sim/110",
+        "fixture_xy_mm": [
+          [
+            153.3234,
+            273.8072
+          ],
+          [
+            153.0578,
+            9.474399999999994
+          ]
+        ],
+        "frame_index": 6,
+        "position_deg": [
+          113.05010202203444,
+          -131.80679217811414,
+          55.871360597763484,
+          137.5951785175146
+        ],
+        "time_ms": 240
+      }
+    },
+    {
+      "canonical": {
+        "command_rad": [
+          1.9730826,
+          -2.300318,
+          0.9749085,
+          2.4014337
+        ],
+        "embodiment": "bench-planar-2r",
+        "episode": "sim/110",
+        "frame_index": 7,
+        "position_rad": [
+          1.973087,
+          -2.300363,
+          0.9749789,
+          2.4014509
+        ],
+        "sample_hz": 25,
+        "source": "mujoco-nominal-analytic",
+        "time_s": 0.28,
+        "world_xy_m": [
+          -0.12380720000000003,
+          0.0933234,
+          0.1405256,
+          0.0930578
+        ]
+      },
+      "raw": {
+        "command_deg": [
+          113.0493056106992,
+          -131.7985129379745,
+          55.858142461429814,
+          137.59201579048548
+        ],
+        "episode": "sim/110",
+        "fixture_xy_mm": [
+          [
+            153.3234,
+            273.8072
+          ],
+          [
+            153.0578,
+            9.474399999999994
+          ]
+        ],
+        "frame_index": 7,
+        "position_deg": [
+          113.04955771212906,
+          -131.8010912480526,
+          55.862176084307535,
+          137.5930012778931
+        ],
+        "time_ms": 280
+      }
+    },
+    {
+      "canonical": {
+        "command_rad": [
+          1.9730826,
+          -2.300318,
+          0.9749085,
+          2.4014337
+        ],
+        "embodiment": "bench-planar-2r",
+        "episode": "sim/110",
+        "frame_index": 8,
+        "position_rad": [
+          1.973084,
+          -2.3003320000000005,
+          0.97493,
+          2.4014391
+        ],
+        "sample_hz": 25,
+        "source": "mujoco-nominal-analytic",
+        "time_s": 0.32,
+        "world_xy_m": [
+          -0.12380720000000003,
+          0.0933234,
+          0.1405256,
+          0.0930578
+        ]
+      },
+      "raw": {
+        "command_deg": [
+          113.0493056106992,
+          -131.7985129379745,
+          55.858142461429814,
+          137.59201579048548
+        ],
+        "episode": "sim/110",
+        "fixture_xy_mm": [
+          [
+            153.3234,
+            273.8072
+          ],
+          [
+            153.0578,
+            9.474399999999994
+          ]
+        ],
+        "frame_index": 8,
+        "position_deg": [
+          113.04938582479052,
+          -131.7993150788877,
+          55.85937432068935,
+          137.59232518769485
+        ],
+        "time_ms": 320
+      }
+    },
+    {
+      "canonical": {
+        "command_rad": [
+          1.9730826,
+          -2.300318,
+          0.9749085,
+          2.4014337
+        ],
+        "embodiment": "bench-planar-2r",
+        "episode": "sim/110",
+        "frame_index": 9,
+        "position_rad": [
+          1.9730831,
+          -2.3003224,
+          0.9749151,
+          2.4014354000000004
+        ],
+        "sample_hz": 25,
+        "source": "mujoco-nominal-analytic",
+        "time_s": 0.36,
+        "world_xy_m": [
+          -0.12380720000000003,
+          0.0933234,
+          0.1405256,
+          0.0930578
+        ]
+      },
+      "raw": {
+        "command_deg": [
+          113.0493056106992,
+          -131.7985129379745,
+          55.858142461429814,
+          137.59201579048548
+        ],
+        "episode": "sim/110",
+        "fixture_xy_mm": [
+          [
+            153.3234,
+            273.8072
+          ],
+          [
+            153.0578,
+            9.474399999999994
+          ]
+        ],
+        "frame_index": 9,
+        "position_deg": [
+          113.04933425858896,
+          -131.79876503940437,
+          55.858520613574605,
+          137.59211319331067
+        ],
+        "time_ms": 360
+      }
+    },
+    {
+      "canonical": {
+        "command_rad": [
+          1.9730826,
+          -2.300318,
+          0.9749085,
+          2.4014337
+        ],
+        "embodiment": "bench-planar-2r",
+        "episode": "sim/110",
+        "frame_index": 10,
+        "position_rad": [
+          1.9730828,
+          -2.3003193,
+          0.9749105000000001,
+          2.4014343000000005
+        ],
+        "sample_hz": 25,
+        "source": "mujoco-nominal-analytic",
+        "time_s": 0.4,
+        "world_xy_m": [
+          -0.12380720000000003,
+          0.0933234,
+          0.1405256,
+          0.0930578
+        ]
+      },
+      "raw": {
+        "command_deg": [
+          113.0493056106992,
+          -131.7985129379745,
+          55.858142461429814,
+          137.59201579048548
+        ],
+        "episode": "sim/110",
+        "fixture_xy_mm": [
+          [
+            153.3234,
+            273.8072
+          ],
+          [
+            153.0578,
+            9.474399999999994
+          ]
+        ],
+        "frame_index": 10,
+        "position_deg": [
+          113.0493170698551,
+          -131.79858742248786,
+          55.85825705298885,
+          137.5920501679532
+        ],
+        "time_ms": 400
+      }
+    },
+    {
+      "canonical": {
+        "command_rad": [
+          1.9730826,
+          -2.300318,
+          0.9749085,
+          2.4014337
+        ],
+        "embodiment": "bench-planar-2r",
+        "episode": "sim/110",
+        "frame_index": 11,
+        "position_rad": [
+          1.9730827,
+          -2.3003184,
+          0.9749091,
+          2.4014339
+        ],
+        "sample_hz": 25,
+        "source": "mujoco-nominal-analytic",
+        "time_s": 0.44,
+        "world_xy_m": [
+          -0.12380720000000003,
+          0.0933234,
+          0.1405256,
+          0.0930578
+        ]
+      },
+      "raw": {
+        "command_deg": [
+          113.0493056106992,
+          -131.7985129379745,
+          55.858142461429814,
+          137.59201579048548
+        ],
+        "episode": "sim/110",
+        "fixture_xy_mm": [
+          [
+            153.3234,
+            273.8072
+          ],
+          [
+            153.0578,
+            9.474399999999994
+          ]
+        ],
+        "frame_index": 11,
+        "position_deg": [
+          113.04931134027716,
+          -131.79853585628632,
+          55.85817683889752,
+          137.59202724964138
+        ],
+        "time_ms": 440
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "snapshot": "episodes.parquet",
+  "sources": {
+    "lerobot-aloha-static-tape": {
+      "inputs": {
+        "aloha-info.json": [
+          "meta/info.json",
+          "894bf85fce63b0b97daa98de46e1be0d0d5b9324b33ba4eab1c5425bac308f02"
+        ],
+        "aloha.parquet": [
+          "data/chunk-000/file-000.parquet",
+          "ff4e1640f3ab7586863332f333dc9341e3cf86b919664c6be90110d37e0ad6d4"
+        ]
+      },
+      "license": "Apache-2.0",
+      "repo": "lerobot/aloha_static_tape",
+      "revision": "92955878beb0da15eee5d4d869841577f87e903e",
+      "url": "https://huggingface.co/datasets/lerobot/aloha_static_tape/tree/92955878beb0da15eee5d4d869841577f87e903e"
+    },
+    "mujoco-nominal-analytic": {
+      "file": "runs/nominal-analytic.json",
+      "fixture_sha256": "491448663a404643054c92f3c7d4d54d17673b92d1401f81c8a77ca7ab357aeb",
+      "sha256": "93ce7a763cdf630222b5916ac230e43990d590058c92000003446f783c1e3131"
+    }
+  },
+  "world_from_fixture": [
+    [
+      0.0,
+      -1.0,
+      0.15
+    ],
+    [
+      1.0,
+      0.0,
+      -0.06
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ]
+}
