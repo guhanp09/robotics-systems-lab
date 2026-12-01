@@ -10,7 +10,7 @@ Independent engineering projects for robotic manipulation, from data ingestion a
 | --- | --- | --- |
 | **Manipulation Bench** | [Replay a trial](https://guhanp09.github.io/robotics-systems-lab/benchmark/) and switch policies, seeds or mount spacing | **108** matched-seed MuJoCo rollouts; the larger learned IK checkpoint passed **11/12** nominal trials versus **5/12** for the small checkpoint and **11/12** for analytic IK |
 | **Robot Dataset Release** | [Inject a timestamp, frame or schema fault](https://guhanp09.github.io/robotics-systems-lab/data-release/) and inspect a unit conversion | **36,212** canonical frames across **62** episodes; clean snapshot passed and all six injected faults were detected |
-| **Arm System Identification** | [Inspect measured and fitted joint traces](https://guhanp09.github.io/robotics-systems-lab/system-id/) on an unseen episode | **1.62° → 0.37°** open-loop replay RMSE across twelve joints and ten held-out physical ALOHA episodes |
+| **Arm System Identification** | [Inspect measured and fitted joint traces](https://guhanp09.github.io/robotics-systems-lab/system-id/) on an unseen episode | **1.62° → 0.37°** open-loop replay RMSE across twelve joints and ten held-out episodes from the public ALOHA hardware dataset |
 
 [![MuJoCo dual-arm benchmark and robotics portfolio](docs/assets/portfolio-preview.png)](https://guhanp09.github.io/robotics-systems-lab/)
 
